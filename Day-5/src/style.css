@@ -1,0 +1,82 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  color:white
+}
+
+
+span{
+  display:inline-block;
+}
+
+.titleWord,
+.titleChars{
+  overflow:hidden;
+}
+
+
+#app{
+  height: 100vh;
+  width:100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#app .title h1{
+  font-size: 8rem;
+  font-weight: 300;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  text-transform: uppercase;
+}
+
+#app .title p{
+  font-size: 2.3rem;
+  width:80%;
+}
+
+.box{
+  height: 100px;
+  width: 100px;
+  margin-bottom: 1rem;
+}
+
+
+.box{
+  background-color: red;
+}
+
+
+.imageGallery{
+  height:30%;
+  width:20%;
+  display: flex;
+  flex-direction: column;
+  gap:2rem;
+}
+
+.imageGallery img{
+  height:60%;
+  width:30%;
+  object-fit: cover;
+
+}
+
+.imageShow{
+  height:70%;
+  width:60%;
+}
+
+.imageShow img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+
+}
